@@ -5,4 +5,7 @@
 
 [Лаба 2](https://baldymaadyr.github.io/mir/lab2/journal.html)
 
+## Лаба39 Китайские пельмени
+
+[Лаба 39](https://baldymaadyr.github.io/mir/lec35/index.html)
 
